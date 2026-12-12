@@ -176,7 +176,7 @@ importers:
   .:
     dependencies:
       '@trivago/prettier-plugin-sort-imports':
-        specifier: ^6
+        specifier: ^6 || ^7.0.0
         version: 6.0.2(prettier@3.5.2)(supports-color@7.2.0)
       prettier:
         specifier: '>=3.0.0'
